@@ -494,7 +494,7 @@
   (:math 85 292 #:w 30 $0) (:math 145 292 #:w 30 $1) (:math 237 292 #:w 30 $2) (:math 305 292 #:w 30 $..c))
 ;chapter 13
 (define (Row* rho . F*) (&cup (apply en0 F*) rho))
-(define (Fa rho t) (: $forall rho (Mo ",") t))
+(define (Fa rho t) (: $forall rho $cm t))
 (define-figure (row-extend.svg "rowext" 700 45)
   (:math 5 30 #:anchor "start" #:w 200 (Fa $rho (Row* $rho $F_1)))
   (:arrow* 175 30 465 30 #:dash "6 4")
